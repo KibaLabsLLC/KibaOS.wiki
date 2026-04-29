@@ -1,7 +1,7 @@
 # KibaOS Wiki
 
 <p align="center">
-  <img src="https://github.com/WolfTech-Innovations/Kiba/branding/kibaos_banner.png" alt="KibaOS Banner" width="100%">
+  <img src="https://github.com/WolfTech-Innovations/Kiba/blob/61359162c79edf8f8114abf06b712e39e0799020/branding/kibaos_banner.png" alt="KibaOS Banner" width="100%">
 </p>
 
 <p align="center">
