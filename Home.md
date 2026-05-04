@@ -23,7 +23,7 @@ Welcome to the official **KibaOS Wiki**. This document provides an exhaustive de
 
 
 ### Base System
-KibaOS is built upon the **Debian 13 (Trixie)** testing branch, providing a modern yet stable foundation intended for use until at least 2030.
+KibaOS is built upon the **Ubuntu Resolute**
 
 - **Kernel:** **CachyOS Kernel** (optimized for desktop responsiveness and performance).
 - **Init System:** **Systemd**.
